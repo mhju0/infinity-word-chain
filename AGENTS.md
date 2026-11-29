@@ -2,6 +2,8 @@
 
 무한끝말잇기 (Infinity Word Chain), an offline Korean word-chain game for iPhone (SwiftUI, iOS 18+). Public GitHub repo (`mhju0/infinity-word-chain`).
 
+Execution: LOCAL
+
 ## Layout
 - `app/WordChainKit` is the game rules, opponent and pacing as a Swift package.
 - `app/InfinityWordChain` is the SwiftUI app; `app/project.yml` is the XcodeGen spec (the `.xcodeproj` and `Info.plist` are generated and git-ignored).
