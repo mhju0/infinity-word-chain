@@ -1,5 +1,7 @@
 # Adaptive opponent research
 
+> Historical report. It describes the first beta's 20-second player clock. The current app uses the `adaptiveV3` policy with ten-second turns.
+
 Baseline: internal beta source `e4b11e1`, policy `adaptive-pacing-1`. This report proposes a playtest candidate. The released beta uses the baseline.
 
 ## What the beta does
