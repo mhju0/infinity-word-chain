@@ -1,0 +1,39 @@
+:root { color-scheme: light dark; --blue: #002fa7; --ink: #18243c; --muted: #52617a; --paper: #fff; --back: #f2f5fb; --line: #d6dfed; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--back); color: var(--ink); font: 17px/1.8 -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif; word-break: keep-all; overflow-wrap: anywhere; }
+header, main, footer { width: min(760px, calc(100% - 40px)); margin-inline: auto; }
+header { padding-block: 32px; }
+header a { color: var(--blue); text-decoration: none; font-size: 20px; font-weight: 600; }
+main { background: var(--paper); padding: clamp(24px, 5vw, 52px); border-top: 5px solid var(--blue); border-radius: 0 0 20px 20px; }
+h1 { margin: 0 0 20px; font-size: clamp(29px, 5vw, 40px); line-height: 1.35; letter-spacing: -.045em; text-wrap: balance; }
+h2 { margin: 36px 0 12px; font-size: 22px; line-height: 1.5; }
+p, ul { margin: 12px 0; }
+p, li { text-wrap: pretty; }
+ul { padding-left: 22px; }
+li + li { margin-top: 7px; }
+a { color: var(--blue); text-underline-offset: 4px; }
+a:focus-visible { outline: 3px solid var(--blue); outline-offset: 5px; }
+.lead { color: var(--muted); font-size: 18px; }
+.button { display: inline-block; padding: 10px 16px; border: 1px solid var(--line); border-radius: 12px; color: var(--blue); font-weight: 600; text-decoration: none; background: var(--paper); }
+.button.primary { background: var(--blue); color: #fff; border-color: var(--blue); }
+.actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+.meta, footer { color: var(--muted); font-size: 14px; }
+strong, .nowrap { white-space: nowrap; }
+footer { padding-block: 28px 40px; }
+footer nav { display: flex; flex-wrap: wrap; gap: 12px 20px; }
+
+/* The word chain from the app's home screen. */
+.chain { display: grid; grid-template-columns: repeat(5, 48px); gap: 22px 6px; width: max-content; margin: 30px 0; font-size: 26px; font-weight: 700; line-height: 1; }
+.chain span { position: relative; display: grid; place-items: center; height: 52px; border: 1.5px solid var(--line); border-radius: 12px; }
+.chain .shared { color: var(--blue); border-color: var(--blue); }
+.chain .down::after { content: ""; position: absolute; top: calc(100% + 4px); left: calc(50% - 1.5px); height: 16px; border-left: 3px dotted var(--blue); }
+
+@media (prefers-color-scheme: dark) {
+  :root { --blue: #6a9bfe; --ink: #e9eef6; --muted: #aab8cf; --paper: #11192a; --back: #080f1c; --line: #344563; }
+  .button.primary { background: #2164fb; border-color: #2164fb; }
+}
+@media (max-width: 380px) {
+  header, main, footer { width: calc(100% - 28px); }
+  main { padding: 22px; }
+  .button { padding-inline: 12px; }
+}
